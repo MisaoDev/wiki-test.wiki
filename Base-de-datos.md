@@ -24,6 +24,9 @@ Los siguientes diagraman corresponden al modelo de datos:
   ![](https://github.com/MisaoDev/wiki-test/blob/main/png/físico-sm.png)
 </details>
 
+### Diferencias entre los modelos
+Entre las diferencias que surgen a medida que se desarrollan los modelos, se puede apreciar la aparición de una tabla intermedia en el modelo lógico, la cual establece y concreta la relación entre producto y venta (por ser una relación muchos-a-muchos). También en el modelo físico se forman los tipos de datos específicos, propios del gestor de base de datos a utilizar (en este caso MySQL).
+
 &nbsp;
 ## Tablas
 
