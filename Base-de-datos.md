@@ -15,13 +15,13 @@ Los siguientes diagraman corresponden al modelo de datos:
 <details>
   <summary>Modelo lógico</summary>
   
-  ![](https://github.com/MisaoDev/wiki-test/blob/main/png/conceptual-sm.png)
+  ![](https://github.com/MisaoDev/wiki-test/blob/main/png/lógico-sm.png)
 </details>
 
 <details>
   <summary>Modelo físico</summary>
   
-  ![](https://github.com/MisaoDev/wiki-test/blob/main/png/conceptual-sm.png)
+  ![](https://github.com/MisaoDev/wiki-test/blob/main/png/físico-sm.png)
 </details>
 
 &nbsp;
